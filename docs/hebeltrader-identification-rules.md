@@ -404,6 +404,16 @@ B = belegt; T = teilweise/indirekt; G = Gegenindiz; U = unbekannt. Bruttomarge u
 
 - **Offene Originalfelder:** Bestätigter Basiswert, Original-WKN/ISIN und Produktart, Einstieg/Kauflimit, Stopps, beide Aktien- und Call-Ziele. +2.048 % ist eine bedingte Werbe-/Szenarioangabe, kein Identitätsbeweis und keine ableitbare WKN. Kein eigener Call-Vorschlag und kein ausgeführter Trade; kein Treffer- oder Performancezählpunkt.
 
+### Nutzerauflösung vom 02.12.2026: Arista Networks / VY7YA9
+
+- **Aktueller Fallstatus:** Vom Nutzer aufgelöst, Originalreport weiterhin nicht vorliegend. Nutzerwortlaut: „nicht schlecht, Top2 VY7YA9“. Die historische Erstbewertung oben bleibt unverändert; ihre damalige Kennzeichnung „ungelöst“ beschreibt den Stand vor dieser Rückmeldung.
+- **Produktidentität unabhängig geprüft:** [Vontobel-Produktseite](https://markets.vontobel.com/de-de/produkte/hebel/optionsscheine/DE000VY7YA95), Abruf 02.12.2026: WKN **VY7YA9**, ISIN **DE000VY7YA95**, **Call auf Arista Networks**, Basispreis **250 USD**, Bezugsverhältnis **0,10**, letzter Handels-/Bewertungstag **19.03.2027**, Rückzahlung 30.03.2027. [Onvista](https://www.onvista.de/derivate/Optionsscheine/332722569-VY7YA9-DE000VY7YA95) bestätigt die Zuordnung. Kein aktueller Kurs wird als Wittmers Originaleinstieg übernommen.
+- **Blindtest-Ergebnis:** Tatsächlicher Basiswert Arista war **Rang 2** hinter Astera und vor Nvidia. **Top-2-Treffer, kein Ersttipp-Treffer.** Ursprüngliche 45-%-Einschätzung für Astera wird nicht rückwirkend verändert.
+- **Fehleranalyse:** Astera wurde wegen des höheren Umsatzwachstums und der höheren Bruttomarge vorgezogen. Der Teaser präzisierte die Margenart jedoch nicht: Aristas sehr hohe operative Marge erfüllt ihn ebenso. Zugleich war Aristas jüngster Aufwärtsimpuls bis einschließlich Nachbörse deutlich konsistenter. Das dokumentierte Gegenindiz zu Astera (nachbörslich −7,4 %) wurde für Rang 1 nicht stark genug gewichtet.
+- **Regelpräzisierung:** Bei generischen Wachstumsangaben zuerst prüfen, welche Margenart gemeint sein kann, und den Chart-Fit bis zum belegbaren Informationsstichtag gleichrangig gewichten. Höhere Wachstumsraten allein beweisen keine Identität. Keine pauschale Ausschlussregel für nachbörsliche Verluste oder bereits früher empfohlene Aktien.
+- **Manueller Regressionstest:** Die ursprüngliche Matrix enthält Aristas operative Marge 44,9/49,1 %, starke Nettoliquidität und stabilere Nachbörse bereits ausdrücklich; damit ist die Auflösung ohne neue Fundamentalgeschichte erklärbar. Diese Gegenprüfung würde den Abstand Astera/Arista aufheben bzw. Arista vorziehen. Das ist eine qualitative retrospektive Prüfung, kein unabhängiger neuer Blindtest und kein automatisierter Softwaretest.
+- **Offen:** Seitenbelege des Originalreports, empfohlener Einstieg, ausdrücklich genanntes Kauflimit, Stopps und beide Aktien-/Call-Ziele. WKN-Mitteilung ist kein Nachweis einer ausgeführten Order. Kein realer Trade oder Handelsgewinn erfasst.
+
 ## Originalcall-Sammlung – 42 Ausgaben aus dem ZIP vom 11.11.2026
 
 Das Archiv enthält 43 PDFs. Die zweite Datei zu 74/25 ist bytegleich und zählt einmal. Die Tabellen beziehen sich auf den historischen Stand der jeweiligen Ausgabe.
