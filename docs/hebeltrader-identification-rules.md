@@ -640,6 +640,16 @@ B = belegt; T = teilweise/Interpretation; G = Gegenindiz; U = unbekannt. Marktf�
 - **Offene Widersprüche/Belege:** „Drei Megatrends“ werden vom Newsletter nicht einzeln genannt: KI/Hybrid Cloud/Quantum ist eine eigene Interpretation. Technologievorsprung, massive Neubewertung und genauer Originalchart sind nicht unabhängig belegt. Datenanbieter-Tageskurse nicht selbst repliziert. Keine Original-WKN, Produktstammdaten, Einstieg, separates Kauflimit, Stopps oder Aktien-/Call-Ziele; aus +1.277 % keinen Call ableiten. Kein ausgeführter Nutzertrade, noch kein Trefferzählpunkt.
 
 
+
+### Nutzerauflösung vom 09.12.2026 – IBM / PM0SQH
+
+- **Nutzerangabe:** „TOP PM0SQH“ unmittelbar nach Ersttipp für 230/26. Als Nutzerauflösung der Aktie **IBM** und Originalcall-WKN **PM0SQH** erfasst, kein Originalreportbeleg.
+- **Blindtest:** Ersttipp IBM bestätigt, **Rang-1-Treffer**. Ursprüngliches Ranking IBM / Microsoft / Nvidia sowie subjektive 75 % unverändert erhalten. Historische Kennzeichnung „ungelöst“ im Ersttipp beschreibt den Zustand vor dieser Auflösung; aktueller Status: durch Nutzer aufgelöst.
+- **Unabhängige Produktprüfung:** [Onvista](https://www.onvista.de/derivate/Optionsscheine/326604953-PM0SQH-DE000PM0SQH9) bestätigt **IBM-Call**, **BNP Paribas Emissions- und Handelsgesellschaft mbH**, ISIN **DE000PM0SQH9**, Basispreis **330 USD**, Bezugsverhältnis **0,1**, Bewertungstag und angegebener letzter Handelstag **19.03.2027**, Rückzahlung/Fälligkeit **25.03.2027**; amerikanische Ausübung, Barausgleich. Stammdaten extern bestätigt; [Emittenten-KID](https://kid.bnpparibas.com/DE000PM0SQH9_DE.pdf) liefert beim Abruf nur Fehlerseite, direkte Produktseite ebenfalls nicht erreichbar. Daher keine behauptete erfolgreiche Primärprüfung der endgültigen Bedingungen.
+- **Abgrenzung:** Suchindex enthielt veraltete Kurse/IBM-Referenz vom Oktober, direkte Seite aktuellere Daten. Keine dieser Marktquoten ist ein belegter empfohlener Einstieg. Originalreport, empfohlener Einstieg, ausdrücklich genanntes Kauflimit, Stopps und beide Aktien-/Call-Ziele fehlen weiterhin. Kein ausgeführter Nutzertrade und keine Performanceauswertung.
+- **Lerneffekt:** Kombination aus bevorstehendem Quantum Day, aktuellem Kursschub und etablierten Konzerngewinnen war in diesem Nutzer-Blindtest zielführend. Nicht rückwirkend als Beweis einer allgemeinen Trefferquote oder der 75-%-Kalibrierung behandeln. Keine Zuordnung des weiterhin offenen Falls 223/26 daraus ableiten.
+
+
 ## Originalcall-Sammlung – 42 Ausgaben aus dem ZIP vom 11.11.2026
 
 Das Archiv enthält 43 PDFs. Die zweite Datei zu 74/25 ist bytegleich und zählt einmal. Die Tabellen beziehen sich auf den historischen Stand der jeweiligen Ausgabe.
