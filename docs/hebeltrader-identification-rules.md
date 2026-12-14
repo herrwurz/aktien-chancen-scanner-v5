@@ -724,6 +724,48 @@ B = belegt; T = teilweise/Interpretation; G = Gegenindiz; U = unbekannt. „Spee
 - **Offen:** Aktienauflösung, Original-WKN und Produktdaten, Einstieg, separates Kauflimit, Stopps und beide Aktien-/Call-Ziele. +1.661 % identifiziert kein Derivat. Keine Call-Empfehlung, kein ausgeführter Nutzertrade, noch kein Trefferzählpunkt.
 
 
+## HEBELTRADER 233/26 – Ersttipp vom 14.12.2026 (ungelöst)
+
+- **Quelle/Zeit:** Vollständiger Newsletter vom Nutzer; Ausgabe und [Verlagsangebot](https://www.boersenmedien.de/produkt/hebeltrader/hebeltrader-23326-5198.html) vom 14.12.2026. Genaue Versandzeit und Originalreport fehlen. Konservative Kursbasis: US-Schluss 11.12.2026; keine späteren Tagesbewegungen verwendet.
+- **Gesamthinweise:** Rekordaufträge, kräftig steigigende Gewinne, hohe Profitabilität, attraktive Bewertung, erhöhter Gewinnausblick, Analystenpotenzial, Aufholbedarf gegenüber davongezogenen Wettbewerbern und wieder zunehmendes Chartmomentum. Der vollständige Newsletter nennt keine Branche und keine konkrete Übernahme. US-Quotierung ab 15:30 Uhr ist ein Indiz, kein harter geografischer Filter. Call-Szenario am oberen Ziel **+1.815 %**, kein Identifikator.
+- **Unveränderlicher Ersttipp:** **1. Eaton (ETN), 2. Parker-Hannifin (PH), 3. General Dynamics (GD)**. Subjektive, **nicht kalibrierte** Zuordnungswahrscheinlichkeiten: **35 % / 25 % / 15 %**, übrige Kandidaten zusammen 25 %. Niedrige Sicherheit, keine bestätigte Identifikation. Die Prozentangabe erfolgt auf ausdrücklichen Nutzerwunsch; nicht als validierte Trefferwahrscheinlichkeit verstehen.
+
+**Top-3-Matrix:** B = belegt, T = teilweise passend, G = belegtes Gegenargument, U = unbekannt. Bewertungsurteile sind eigene Einordnung; Segmentmargen sind keine Konzern-Netto-Margen.
+
+| Kernhinweis | Eaton | Parker-Hannifin | General Dynamics |
+|---|---|---|---|
+| Rekordaufträge | B: Q3-Auftragsdollar in beiden Electrical-Sparten und Aerospace auf Rekord; Electrical-Backlog +46 %, Aero +33 % | T: Konzern-Backlog Rekord, Industrie-Backlog 13,7 Mrd. USD; rollierende Auftragsraten +13 %. Auftragsbestand ist nicht Auftragseingang | B: Q3-Aufträge 98,8 Mrd. USD, Backlog 220,3 Mrd.; 270,7 Mrd. inklusive potenzieller Verträge nicht als festen Backlog ausgeben |
+| Gewinne und Profitabilität | B/T: bereinigtes EPS 3,68 nach 3,07 USD (+19,9 %), GAAP-EPS nur +6,9 %; Segmentmarge 25,3 % | B/T: bereinigtes EPS +23 %, GAAP +10 %; bereinigte Segmentmarge 28,6 % | B/T: EPS +15,7 %, operatives Ergebnis +14,7 %; operative Marge 10,5 %, weniger prägnant für „hochprofitabel“ |
+| Erhöhte Gewinnprognose | B: bereinigtes FY26-EPS 13,70–13,80 nach 13,40–13,60 USD; GAAP-Mitte dagegen geringfügig niedriger | B: FY27-Prognose erhöht, bereinigtes EPS 36,45–37,25 USD; enthält Filtration Group | T: EPS 17,20–17,30 nach 16,80–16,90 laut veröffentlichtem Call-Transkript; Primärfreigabe enthält keine EPS-Guidance |
+| Attraktive Bewertung | T: 320,37 / 13,75 = 23,3 auf bereinigte FY26-Guidance; kein automatischer Beweis für Unterbewertung | T: 935,62 / 36,85 = 25,4 auf bereinigte FY27-Guidance; kein klarer Schnäppchenbeleg | T: 372,24 / 17,25 = 21,6 auf FY26-Guidance; unterschiedliche Geschäftsmodelle/Geschäftsjahre beachten |
+| Analystenpotenzial | B/T: Konsens ca. 456,85 USD, +42,6 %; Wolfe-Herabstufung am 08.12. widerspricht einhelliger Euphorie, die der Teaser aber nicht behauptet | B: Konsens ca. 1.143 USD, +22,2 %, Wolfe-Upgrade am 08.12. | T: Konsens ca. 418,87 USD, +12,5 %, weniger ausgeprägtes Potenzial |
+| Wettbewerber davongezogen | T/U: ETN-YTD-Gesamtrendite +1,74 % vs. Vertiv ca. +6,48 %/GE Vernova +4,80 %; nur mäßiger Abstand, „davongezogen“ nicht überzeugend belegt | U: kein belastbar abgegrenzter historischer Peer-Vergleich | U: kein belastbar abgegrenzter historischer Peer-Vergleich |
+| Chart nimmt Fahrt auf | G: 356,01 USD am 03.12., nur 320,37 am 11.12. (−10,0 %); vom Schluss 20.11. nur +2,9 %. Kein bestätigter bullisher Ausbruch | T: 871,86 am 20.11. auf 935,62 (+7,3 %), aber unter 960,65 vom 03.12.; nur Erholung | T: 341,50 am 20.11. auf 372,24 (+9,0 %), aber unter 377,11 vom 04.12.; nur Erholung |
+
+**Aktive Gegenprüfung:** Neben PH und GD wurden acht weitere Kandidaten geprüft. Lockheed Martin: Q3-Nettoergebnis +14 %, Rekordbacklog 292 Mrd. USD und erhöhter Ausblick passen, aber Konsenspotenzial nur ca. 9 %; kein eindeutiger Bewertungs-/Nachholbeleg. Honeywell: bereinigtes EPS +34 %, höhere Prognose, Backlog fast 19 Mrd. USD (+7 %), aber Rekordauftragseingang nicht belegt; GAAP-EPS −20 % und Spin-off erschweren Vergleich. ABB: Rekordaufträge 12,055 Mrd. USD (+40 %), operatives EBITA +24 %, aber EPS −2 % und keine konkrete erhöhte EPS-Prognose belegt. GE Aerospace: Aufträge +49 %, bereinigtes EPS +36 %, höhere Prognose, aber kein überzeugender Schnäppchen-/Peer-Nachholbeleg. Emerson: Q4-Aufträge +14 %, bereinigtes EPS +15 %, aber jüngste FY27-Prognose ist Erstprognose, Rekordauftragseingang nicht belegt. Carrier: Rekordbacklog über 8,5 Mrd. USD, aber Q3-EPS-Prognose 2,85–2,90 nach ca. 2,90 USD nicht erhöht; GAAP-Verlust durch Abschreibung. Cummins: Rekord-EBITDA 18,9 % und EPS-Sprung, aber Umsatzprognose eingeengt auf ca. +10 % nach +10–13 %, EBITDA-Margenausblick ca. 18,2 % innerhalb alter Spanne statt klarer Erhöhung. RTX: Rekordbacklog 340 Mrd. USD, bereinigtes EPS +33 % (inkl. 0,25 USD Zollkostenerstattung), höhere Prognose; kein eindeutiger Nachhol-/Bewertungsvorteil. Frühere RTX-Empfehlung 204/26 war kein Ausschlussgrund. Zusätzlich CAT/JCI gesichtet: CAT record backlog und EPS +45 % passen, konkrete erhöhte EPS-Prognose fehlt im geprüften Release; JCI record backlog und Q4-Aufträge +44 %, aber FY27-Erstprognose ist keine Erhöhung.
+
+**Falsifikation/Entscheidung:** PH bietet das bessere Erholungsbild und eine klar datierte Prognoseerhöhung; würde der Report einen Rekord-Auftragsbestand sowie Filtration Group hervorheben, wäre Platz 2 plausibler. Eaton liegt vor allem wegen der expliziten Rekordaufträge in drei Sparten und des größeren Analystenpotenzials vorn. Der klare Chartwiderspruch und nur teilweise bestätigte Bewertung/Peer-Lücke drücken die Sicherheit erheblich; daher offen lassen statt eindeutige Lösung behaupten.
+
+**Quellen (vor Veröffentlichung vorhandene Unternehmensinformationen; Kurs-/Konsensseiten Abruf 14.12., historischen Stand explizit geprüft):**
+- Eaton Q3, 03.11.: https://www.sec.gov/Archives/edgar/data/1551182/000155118226000037/etn09302026exhibit99.htm ; Q2, 31.07.: https://www.sec.gov/Archives/edgar/data/1551182/000155118226000027/etn06302026exhibit99.htm
+- PH Q1 FY27, 05.11.: https://investors.parker.com/news-events/press-releases/detail/515/parker-delivers-record-fiscal-2027-first-quarter-results
+- GD Q3, 30.10.: https://www.sec.gov/Archives/edgar/data/40533/000004053326000036/gd-20261004exhibit991.htm ; ergänzend veröffentlichtes Management-Transkript (Sekundärhost): https://stockanalysis.com/stocks/gd/transcripts/718470-q3-2026/
+- LMT Q3, 22.10.: https://www.sec.gov/Archives/edgar/data/936468/000162828026066780/ex991q32026.htm
+- HON Q3, 22.10.: https://www.sec.gov/Archives/edgar/data/773840/000077384026000141/exhibit99-q32026earningsre.htm
+- ABB Q3, 20.10.: https://www.abb.com/global/en/news/139696/q3-2026-results
+- GE Q3, 20.10.: https://www.geaerospace.com/news/press-releases/ge-aerospace-announces-third-quarter-2026-results
+- EMR FY26, 04.11.: https://ir.emerson.com/news-events/press-releases/detail/649/emerson-reports-fourth-quarter-and-full-year-2026-results-provides-initial-2027-outlook
+- CARR Q3, 29.10.: https://ir.carrier.com/news/news-details/2026/Carrier-Reports-Third-Quarter-2026-Results/default.aspx
+- CMI Q3: https://investor.cummins.com/news/detail/705/cummins-reports-strong-third-quarter-2026-results
+- RTX Q3, 20.10.: https://www.rtx.com/news/news-center/2026/10/20/rtx-reports-q3-2026-results
+- CAT Q3, 29.10.: https://www.sec.gov/Archives/edgar/data/18230/000001823026000052/ex991toformcat3q2026earnin.htm ; JCI Q4, 27.10.: https://www.sec.gov/Archives/edgar/data/833444/000083344426000101/q4exh991xq4fy26earningsrel.htm
+- Historische Tageskurse: https://stockanalysis.com/stocks/etn/history/ ; https://stockanalysis.com/stocks/ph/history/ ; https://stockanalysis.com/stocks/gd/history/
+- Analysten: https://stockanalysis.com/stocks/etn/forecast/ ; https://stockanalysis.com/stocks/ph/forecast/ ; https://stockanalysis.com/stocks/gd/forecast/ ; https://stockanalysis.com/stocks/lmt/forecast/
+- Peer-Gesamtrenditen mit uneinheitlichen Anbieterdetails, daher nur Teilindiz: https://finance.yahoo.com/quote/ETN/ ; https://www.financecharts.com/stocks/VRT/performance/total-return ; https://www.financecharts.com/stocks/GEV/summary/price
+
+**Offen:** Originalreport, Aktienauflösung, Original-WKN und sämtliche originalen Handelsmarken. +1.815 % lässt keinen konkreten Call ableiten. Keine Call-Empfehlung, keine bestätigte Ausführung und kein Trefferzählpunkt.
+
+
 ## Originalcall-Sammlung – 42 Ausgaben aus dem ZIP vom 11.11.2026
 
 Das Archiv enthält 43 PDFs. Die zweite Datei zu 74/25 ist bytegleich und zählt einmal. Die Tabellen beziehen sich auf den historischen Stand der jeweiligen Ausgabe.
