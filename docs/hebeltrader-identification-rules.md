@@ -766,6 +766,49 @@ B = belegt; T = teilweise/Interpretation; G = Gegenindiz; U = unbekannt. „Spee
 **Offen:** Originalreport, Aktienauflösung, Original-WKN und sämtliche originalen Handelsmarken. +1.815 % lässt keinen konkreten Call ableiten. Keine Call-Empfehlung, keine bestätigte Ausführung und kein Trefferzählpunkt.
 
 
+## HEBELTRADER 236/26 – Ersttipp vom 17.12.2026 (ungelöst)
+
+- **Quelle/Zeit:** Vollständiger Newsletter vom Nutzer am 17.12.2026. Ausgabe 236/26 im Originalteaser; Veröffentlichungsdatum aus aktuellem Gesprächskontext und Donnerstags-/Insights-Bezug abgeleitet, Verlagsarchiv und genaue Versandzeit nicht unabhängig bestätigt. Kursstichtag **US-Schluss 16.12.2026**. Bereits angezeigte Kurse vom 17.12. nicht in die Identifikation einbeziehen.
+- **Gesamthinweise:** Hochprofitabler Technologiegigant, explosionsartig steigende Umsätze und Gewinne, starke Perspektiven, kräftige Korrektur mit nun technischen Kaufsignalen, optimistische Analysten. Newsletter betont Erholung in Technologie/Halbleitern am Vortag sowie saisonalen Rückenwind. Die eigentliche Empfehlung nennt keinen konkreten Chip, Kunden oder Übernahme; KI ist im Empfehlungstext nicht ausdrücklich genannt. US-Quotierung ab 15:30 Uhr ist nur ein Indiz. Beworbenes Call-Szenario **+1.872 %**; weder Renditeprognose noch WKN-Identifikator.
+- **Unveränderlicher Ersttipp:** **1. Broadcom (AVGO), 2. AMD (AMD), 3. Arista Networks (ANET)**. Subjektive, **nicht kalibrierte** Zuordnungswahrscheinlichkeiten auf ausdrücklichen Nutzerwunsch: **55 % / 20 % / 15 %**, andere zusammen 10 %. Mittlere Sicherheit, keine bestätigte Identifikation. Frühere Broadcom-/Arista-Empfehlungen schließen Wiederholung nicht aus.
+
+**Top-3-Matrix:** B = belegt, T = teilweise passend, U = unbekannt, G = Gegenargument. Operative Margen und Bruttomargen nicht vermischen.
+
+| Kernhinweis | Broadcom | AMD | Arista |
+|---|---|---|---|
+| Explosives Umsatzwachstum | B: Q4 FY26 35,442 Mrd. USD, +97 %; AI-Halbleiter +245 % | B/T: Q3 13,377 Mrd. USD, +45 %, Datacenter +97 %; Konzernwachstum deutlich geringer als AVGO | B/T: Q3 3,66 Mrd. USD, +58,5 %; stark, aber geringere absolute Größe |
+| Rasant steigende Gewinne | B: bereinigtes EPS 3,91 USD, +100 %; GAAP operatives Ergebnis 19,436 vs. 7,508 Mrd. USD | B: GAAP-EPS +95 %, bereinigtes EPS +74 % | B: GAAP-EPS 1,22 vs. 0,67 USD (+82 %), bereinigt 1,20 vs. 0,77 (+56 %) |
+| Hohe Profitabilität | B: operative GAAP-Marge ca. 54,8 %, bereinigt ca. 66,6 % | B/T: operative Marge 21 % GAAP/29 % bereinigt, deutlich niedriger | B: operative Marge 44,9 % GAAP/49,1 % bereinigt |
+| Zukunftsperspektiven | B: Q1 FY27 Umsatzguide 38,7 Mrd. USD (+100 %), AI-Umsatz 26 Mrd. | B: Q4-Guide 17 Mrd. USD ±3 %, +66 %; Helios/Venice-Ramp und neue Kooperationen | B: Q4-Guide 3,9–4,0 Mrd. USD, bereinigte operative Marge 48–49 %, AI-Ethernet-Architekturen |
+| Kräftige Korrektur | B: 52-Wochen-Hoch 495 USD; November-Intradaytief 278; Schluss 16.12. 360,68 noch ca. 27 % unter Hoch | B/T: jüngster Rücklauf 490,43 Schluss 03.12. auf 408,50 am 14.12. (−16,7 %); vollständige Peak-Korrektur nicht berechnet | B: 216,74 Schluss 09.10. auf 163,99 am 25.11. (−24,3 %); Dezembererholung |
+| Nun technisches Kaufsignal | B/T: Schluss 11.12. 350,80 über lokalem Hoch 03.12. 345,67; 16.12. 360,68. Eigene lokale Ausbruchseinordnung, Wittmers Indikator unbekannt | T: 16.12. +9,30 % auf 454,45 über Hoch 09.12. 438,28, aber unter Hoch 03.12. 492,77 | T: 16.12. +7,16 % auf 204,11; über vorangegangener Seitwärtszone, aber Schluss noch knapp unter Hoch 03.12. 204,66 |
+| Optimistische Analysten | B/T: datierte JPM-Empfehlung 15.12. Buy/Ziel 600 USD, BofA 14.12. 425, DBS 11.12. Erhöhung 390→470; auch einzelne Zielsenkungen am 10.12. | B/T: Jefferies 14.12. Buy/Ziel 650 USD; nicht alle Kursziele original unabhängig beim Analysten geprüft | B/T: JPM 14.12. Buy/Ziel 270 USD, Barclays 11.12. 236 USD; kein exklusiver Identifikator |
+| Spezifischer eindeutiger Fingerabdruck | U: exakte Wachstumsverdopplung plus frische Zahlen vom 09.12. sind stärkste Indizien, im Teaser aber keine Zahlen genannt | U: keine passende exklusive Produkt-/Transaktionsnennung im Teaser | U: keine passende exklusive Produkt-/Transaktionsnennung im Teaser |
+
+**Mindestens fünf Gegenkandidaten aktiv geprüft (außer AVGO):**
+1. **AMD:** vollständiger Q3-Release vom 03.11., Wachstum, Margen, Q4-Ausblick, datierte Analystennennung und Kursreihe geprüft; ernsthafte Nummer 2 wegen stärkstem Tagesimpuls am 16.12. und Ausbruch über jüngste Zwischenhochs. Gegen AVGO sprechen geringere Margen und geringeres Konzernumsatzwachstum.
+2. **Arista:** vollständiger Q3-Release vom 03.11., Rekordwachstum/Profitabilität, Q4-Guide, Analysten und Kursreihe geprüft. Sehr gute Alternative; die frühere Nutzerauflösung 225/26 (VY7YA9) ist kein Ausschlussgrund und löst 236 nicht auf. Kleinere Unternehmensdimension und weniger ausgeprägte Wachstumsbeschleunigung als AVGO.
+3. **Nvidia:** Q3 FY27-Release 17.11. bestätigt Umsatz +103 % auf 115,8 Mrd. USD, hohe Bruttomargen 74,8 % GAAP/74,9 % bereinigt, EPS 2,70/2,68 USD. Aber bis 16.12. kein überzeugender Befreiungsschlag: Schluss 123,28 nach 119,22 am 15.12., unter 127,53 vom 11.12. und 150,57 vom 03.12.; am 16.12. frisches Intradaytief 118,25. Die Erholung allein genügt nicht als bestätigtes Kaufsignal. Analystenzielkürzungen in zeitgenössischer Berichterstattung stehen uneingeschränkter Euphorie entgegen; Primärnoten nicht verfügbar.
+4. **TSMC:** Q3-Release 15.10.: Umsatz in NT$ +50,9 %, in USD +41,2 %, EPS/Nettoergebnis +68,7 %, operative Marge 58,7 %. Wachstum und hohe Profitabilität passen. NYSE-ADR bedeutet US-Quotierung trotz Taiwan. Am 16.12. +5,04 % auf 333,40 USD, aber unter Zwischenhochs 342,30 vom 09.12./347,65 vom 08.12. Technischer Befreiungsschlag weniger klar als AVGO/AMD; keine spezifische Foundry-/2nm-Spur im Teaser.
+5. **Palantir:** Q3-Unternehmenspräsentation bestätigt Umsatz 2,31 Mrd. USD (+96 %), bereinigtes operatives Ergebnis 1,43 Mrd./62 % Marge nach 601 Mio./51 %. Beide gekürzten IR-News-URLs lieferten nur Navigation, daher Originalpräsentation statt fehlender News-Inhalte verwendet. Kurs 16.12. 182,96 (+2,81 %) noch unter Hoch 09.12. 189,35; kein eindeutiger neuer Ausbruch. Mizuho-Ziel am 16.12. von 245 auf 230 gesenkt laut Sekundäranbieter; Analystenbild weniger einheitlich. Keine explizite Software-/Regierungs-/AIP-Spur im Teaser. Nicht hart ausgeschlossen.
+
+**Aktive Falsifikation:** Für AMD statt Broadcom spricht der Tagesanstieg +9,3 % am 16.12. und der lokale Ausbruch. Für Arista sprechen hoher operativer Gewinn und +7,16 % am selben Tag. AVGO bleibt vorne wegen nahezu verdoppeltem Konzernumsatz/bereinigtem EPS, sehr hoher operativer Marge, frischem Q4-Bericht und bereits früher erfolgtem lokalen Ausbruch. Der Teaser liefert keine exklusiven Zahlen oder Produkte; alle drei bleiben plausibel. Das Fehlen einer KI-Nennung wurde nicht als Ausschluss benutzt. Santa-Claus-Saisonalität und +1.872 % haben keine nennenswerte Trennschärfe.
+
+**Quellen:**
+- Broadcom Q4/FY26, 09.12.: https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm
+- AMD Q3, 03.11.: https://ir.amd.com/news-events/press-releases/detail/1303/amd-reports-third-quarter-2026-financial-results
+- Arista Q3, 03.11.: https://www.arista.com/company/news/press-release/25025-pr-20261103
+- Nvidia Q3 FY27, 17.11.: https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx
+- TSMC Q3, 15.10.: https://www.sec.gov/Archives/edgar/data/1046179/000104617926000726/a3q26e_withguidancexfinal.htm
+- Palantir Originalpräsentation Q3 (veröffentlicht November; Seiten 4, 19–20): https://investors.palantir.com/files/Palantir%20-%20Q3%202026%20Business%20Update.pdf
+- Historische Tagesreihen (nur Daten bis 16.12.): https://stockanalysis.com/stocks/avgo/history/ ; https://stockanalysis.com/stocks/amd/history/ ; https://stockanalysis.com/stocks/anet/history/ ; https://stockanalysis.com/stocks/nvda/history/ ; https://stockanalysis.com/stocks/tsm/history/ ; https://stockanalysis.com/stocks/pltr/history/
+- Analystennennungen mit Datum vor 17.12., Sekundäraggregator, Originalnoten nicht vorhanden: https://stockanalysis.com/stocks/avgo/forecast/ ; https://stockanalysis.com/stocks/amd/forecast/ ; https://stockanalysis.com/stocks/anet/forecast/ ; https://stockanalysis.com/stocks/pltr/forecast/
+- Historisches Broadcom-Hoch: https://www.marketwatch.com/data-news/broadcom-inc-stock-rises-monday-still-underperforms-market-bcd38cd0-8a220e9b613c (23.11.; Hoch 495 USD vom 03.06.); Gegenprobe: https://stockanalysis.com/stocks/avgo/
+- Zeitgenössischer Nvidia-Analystengegenbeleg, Primärnote fehlt: https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd (15.12.).
+
+**Offen:** Originalreport, unabhängiger Veröffentlichungsbeleg, Auflösung, Original-WKN und sämtliche originalen Handelsmarken. Aktuelle Aggregat-Kursziele können sich am Abrufdatum ändern; deshalb datierte Einzelratings statt nach Börsenöffnung berechneter Upsides verwendet. Keine Call-Empfehlung, keine bestätigte Ausführung und kein Trefferzählpunkt.
+
+
 ## Originalcall-Sammlung – 42 Ausgaben aus dem ZIP vom 11.11.2026
 
 Das Archiv enthält 43 PDFs. Die zweite Datei zu 74/25 ist bytegleich und zählt einmal. Die Tabellen beziehen sich auf den historischen Stand der jeweiligen Ausgabe.
