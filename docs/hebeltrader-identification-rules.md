@@ -852,6 +852,16 @@ B = belegt; T = teilweise/Interpretation; G = Gegenindiz; U = unbekannt. „Spee
 **Offen:** Originalreport, unabhängiger Veröffentlichungsbeleg, Aktienauflösung, Original-WKN und sämtliche originalen Handelsmarken. +2.537 % liefert keine Call-WKN. Keine Call-Empfehlung, keine bestätigte Ausführung und kein Trefferzählpunkt.
 
 
+### Auflösung 237/26 – AMD / JG0UEK (Nutzer, 18.12.2026)
+
+- **Nutzerauflösung:** Nach dem festgehaltenen Ersttipp nennt der Nutzer **JG0UEK**. Das wird im unmittelbaren Kontext als Auflösung zu 237/26 erfasst, kein Originalreport oder Ausführungsbeleg.
+- **Unabhängige Produktzuordnung:** [onvista-Detailseite](https://www.onvista.de/derivate/Optionsscheine/341580462-JG0UEK-DE000JG0UEK1), abgerufen 18.12.2026, bestätigt **AMD / Advanced Micro Devices**, ISIN **DE000JG0UEK1**, **J.P. Morgan SE**, klassischer Call, **Basispreis 720 USD**, **Bezugsverhältnis 0,1**, **Bewertungstag/letzter Handelstag laut Anbieter 16.04.2027**, **Rückzahlung 23.04.2027**, amerikanische Ausübung, Barausgleich. Sekundärquelle; direkter [Emittenten-KID-Abruf](https://priips.jpmorgan.com/priips/document/DE000JG0UEK1/DE/pop) schlug fehl. Emittentenbedingungen nicht gelesen.
+- **Blindtest:** Ersttipp **Nvidia falsch**, **AMD Rang 2 richtig**; Top-3-Treffer, **kein Ersttipp-Treffer**. Ursprüngliches Ranking und subjektive 60/20/15-%-Angaben bleiben unverändert. Keine rückwirkende Anhebung der Konfidenz.
+- **Fehleranalyse:** Der frische Nemotron-Start wurde gegenüber AMDs ebenfalls konkret belegter Helion-Architektur zu stark gewichtet. AMDs am 17.12. vollzogener Schlussausbruch über das Hoch vom 03.12. war mindestens ebenso aussagekräftig wie Nvidias Überwindung eines näheren Zwischenhochs. Der Teaser nannte weder Nemotron noch Nvidia-exklusive Merkmale; zeitliche Nähe allein war nicht hinreichend.
+- **Prüfregel/Regression:** Bei Agenten-Hardware-Teasern Nvidia **und AMD** nach Produktbezug, Gewinnwachstum und gleich weit zurückliegenden Widerständen vergleichen. Ein neuer Nvidia-Agentenstart darf einen belegten AMD-Agentenbezug plus stärkerem Ausbruch nicht überstimmen. Daraus keine pauschale AMD-Präferenz ableiten; der historische Ersttipp bleibt unangetastet.
+- **Offen:** Original-PDF mit Seitenbelegen, empfohlener Einstieg, ausdrücklich genanntes Kauflimit, Stopps, beide Aktien-/Call-Ziele. +2.537 % aus dem Teaser ersetzt diese Marken nicht. Kursanzeige ohne Brief und mit inkonsistenten Spreadfeldern nicht als ausführbaren aktuellen Kaufkurs übernehmen. Keine konkrete Ausführung allein aus der WKN ableiten; hypothetische 500-EUR-Rechnung und reale Trades separat führen.
+
+
 ## Originalcall-Sammlung – 42 Ausgaben aus dem ZIP vom 11.11.2026
 
 Das Archiv enthält 43 PDFs. Die zweite Datei zu 74/25 ist bytegleich und zählt einmal. Die Tabellen beziehen sich auf den historischen Stand der jeweiligen Ausgabe.
