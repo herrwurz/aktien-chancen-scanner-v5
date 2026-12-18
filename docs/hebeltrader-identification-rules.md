@@ -809,6 +809,49 @@ B = belegt; T = teilweise/Interpretation; G = Gegenindiz; U = unbekannt. „Spee
 **Offen:** Originalreport, unabhängiger Veröffentlichungsbeleg, Auflösung, Original-WKN und sämtliche originalen Handelsmarken. Aktuelle Aggregat-Kursziele können sich am Abrufdatum ändern; deshalb datierte Einzelratings statt nach Börsenöffnung berechneter Upsides verwendet. Keine Call-Empfehlung, keine bestätigte Ausführung und kein Trefferzählpunkt.
 
 
+## HEBELTRADER 237/26 – Ersttipp vom 18.12.2026 (ungelöst)
+
+- **Quelle/Zeit:** Vollständiger Newsletter vom Nutzer am 18.12.2026; Ausgabe 237/26 ausdrücklich genannt. Datum aus Gesprächskontext, Verweis auf gestrige Donnerstags-Insights und Winterpause bis 11.01.2027 abgeleitet; Verlagsarchiv/Originalreport und genaue Versandzeit nicht unabhängig bestätigt. Kursbasis **US-Schluss 17.12.2026**; keine am 18.12. angezeigten Bewegungen verwendet.
+- **Gesamthinweise:** KI-Agenten als neuer Wachstumsturbo, technologisch führender Konzern, heftige Korrektur, explodierende Gewinne, rasant steigende Nachfrage und neue technische Kaufsignale. Der Marktkommentar betont zweistellige Halbleitergewinne am Vortag, benennt aber nicht die Branche der eigentlichen Empfehlung. US-Quotierung ab 15:30 Uhr ist kein geografischer Ausschlussfilter. Call-Szenario **+2.537 %** identifiziert weder Aktie noch WKN.
+- **Unveränderlicher Ersttipp:** **1. Nvidia (NVDA), 2. AMD (AMD), 3. Palantir (PLTR)**. Subjektive, **nicht kalibrierte** Zuordnungswahrscheinlichkeiten gemäß Nutzerwunsch **60 % / 20 % / 15 %**, andere zusammen 5 %. Mittlere Sicherheit, keine Auflösung. Der offene Ersttipp 236/26 (Broadcom) bleibt unverändert; eine heutige Nvidia-Zuordnung löst keine ältere Ausgabe auf.
+
+**Top-3-Matrix:** B = belegt, T = teilweise passend, U = unbekannt, G = Gegenargument. Alle Prozentvergleiche gerundet; technische Signale sind eigene lokale Interpretation, nicht Wittmers belegtes Modell.
+
+| Kernhinweis | Nvidia | AMD | Palantir |
+|---|---|---|---|
+| Konkreter Agenten-Treiber | B: Nemotron 3.5 Decision am **15.12.** veröffentlicht; Nemotron-4-Ausblick am 01.12. | B: Helion-Referenzarchitektur für agentische Systeme im Q3-Release vom 03.11. | B/T: AIP/Agent Stack; Agent SDK und Agent Manager laut datierten Release-Notes am **15.12.** allgemein verfügbar. Vollabruf der Release-Seite lieferte nur Navigation; datierter Suchindexauszug vorhanden |
+| Gewinnexplosion | B: Q3 FY27 GAAP-Nettoergebnis +105 %, operatives Ergebnis +115 %; bereinigtes EPS +111 % auf neu vergleichbarer SBC-Basis | B: Q3 GAAP-operatives Ergebnis +123 %, Nettoergebnis +95 %; bereinigtes EPS +74 % | B: Q3 GAAP-operatives Ergebnis 1,085 Mrd. nach 393 Mio. USD (ca. +176 %); bereinigt 1,427 Mrd. nach 601 Mio. (ca. +138 %) |
+| Nachfrage/Wachstum | B: Umsatz +103 % auf 115,8 Mrd. USD, Datacenter +110 % | B: Umsatz +45 %, Datacenter +97 %, Q4-Umsatzguide +66 % | B: Umsatz +96 % auf 2,313 Mrd. USD, US Commercial +148 % |
+| Technologieführerschaft | T: GPU-/Compute-Plattform und eigenes Agenten-Ökosystem passen; keine exklusive Technologiemarke im Teaser | T: Instinct/EPYC/Helios/Helion passen; Führungsanspruch gegenüber Nvidia nicht aus dem Teaser beweisbar | T: Ontology/AIP-Agenten passen; „technologisch führend“ kein eindeutiger Maßstab |
+| Heftige Korrektur | B: Schluss 09.10. 229,28 auf 119,22 am 15.12. ca. −48 %; Schluss 17.12. 137,77 noch ca. −40 % zum Vergleichskurs | B/T: Schluss 18.11. 530,14 auf 408,50 am 14.12. ca. −23 %; 17.12. bereits 507,18 | B/T: Schluss 09.10. 209,05 auf 143,49 am 20.11. ca. −31 %; 17.12. bereits 194,80 |
+| Frisches Kaufsignal | B/T: 17.12. **+11,75 %** auf 137,77, Schluss über Hoch 09.12. 134,39; lokaler Befreiungsschlag, übergeordnete Trendwende offen | B/T: 17.12. **+11,60 %** auf 507,18, über Hoch 03.12. 492,77; stärkerer lokaler Chartbeleg als am Vortag | B/T: 17.12. **+6,47 %** auf 194,80 über Hoch 09.12. 189,35; kein zweistelliger Tagesgewinn, den eigentliche Empfehlung aber auch nicht fordert |
+| Offene Gegengründe | G/T: Kursimpuls wurde zeitgenössisch auch mit US-China-/Regulierungsanhörung erklärt, nicht ausschließlich Agenten. Produktstart beweist keinen zusätzlichen Umsatz. Langfristiger Abwärtstrend nicht widerlegt | T: Agenten-Hinweis ebenfalls konkret, gute Zahlen; stärkere Erholung bedeutet weniger verbleibende Comeback-Lücke | T: Agentenstart am selben Datum wie Nvidia ist echter Gegenbeleg gegen exklusive Nemotron-Zuordnung; Software statt Halbleiter kein Ausschlussgrund |
+
+**Aktive Prüfung von mindestens fünf Gegenkandidaten (außer Nvidia):**
+1. **AMD:** vollständiger Q3-Release inklusive Helion/Helios, Wachstumszahlen und Tagesreihe geprüft. Stärkster direkter Hardware-Gegenkandidat; Platz 2 wegen echtem Agentenbezug und zweistelligem Ausbruch am 17.12.
+2. **Palantir:** Q3-Originalpräsentation (Seiten 14, 19–20, 31) und Release-Notes-Suchauszug vom 15.12. sowie Tagesreihe geprüft. Agenten-/Gewinnkombination sehr stark; bereits weit fortgeschrittene Erholung schwächt „heftige Korrektur jetzt nutzen“, verhindert die Zuordnung aber nicht.
+3. **Salesforce:** Q3 FY27 vom 02.12. bestätigt Agenten-Nutzung (7,2 Mrd. Agentic Work Units im Quartal), Umsatz +13 %, bereinigtes EPS +27 %, GAAP-EPS +13 %. Nettoergebnis 2,03 nach 2,09 Mrd. USD gesunken; höhere EPS auch durch deutlich weniger Aktien. Gegen „explodierende Gewinne“ spricht damit der Konzerngewinn. Kurs 17.12. +1,86 % auf 159,24 unter Hoch 16.12. 159,94 und 15.12. 165,71; kein vergleichbar klarer lokaler Ausbruch.
+4. **ServiceNow:** Q3-Release 28.10. mit 13-fachem Agentic-AI-Verbrauch YTD, höherem AI-ACV-Ziel 1,7 Mrd. USD und Umsatz +20,5 % passt zum Agenten-Thema. Aber GAAP-EPS 0,27 nach 0,48 USD und bereinigtes Nettoergebnis 1,039 nach 0,992 Mrd. USD (nur ca. +4,7 %) widersprechen einer aktuellen Gewinnexplosion. Kurs 17.12. 79,14 knapp unter Hoch 15.12. 79,27, Erholung statt eindeutiger Ausbruch.
+5. **Alphabet:** offizielles Q3-Managementtranskript 28.10.: Umsatz +25 %, Cloud +103 %, operatives Konzernergebnis +30 %. Cloudgewinn mehr als verdreifacht, aber Konzern-Nettoergebnis und EPS durch negative Bewertungsergebnisse gesunken. Agenten-/Gemini-Ökosystem plausibel; der Teaser müsste „Gewinne“ primär auf Cloud oder Zukunft beziehen. Schlechterer unmittelbarer Gesamtfit.
+6. **SAP:** Q3-Primärmeldung 21.10., Joule Work/Autonomous Enterprise und NYSE-ADR berücksichtigen; nicht wegen Deutschland aussortiert. Cloudumsatz +26 %, Konzernumsatz +13 %, IFRS-/bereinigter operativer Gewinn jeweils +18 %. Gute Entwicklung, aber viel schwächere Gewinnexplosion als die Top 3. Vollständiger historischer Chartvergleich nicht durchgeführt, daher kein harter technischer Ausschluss.
+
+**Falsifikation/Entscheidung:** Ein Agenten-Schlagwort allein hätte vorschnell Salesforce/ServiceNow nahegelegt. Die Gewinnentwicklung spricht klar gegen beide. AMD hat ein ebenso konkretes Agentenprodukt, Palantir sogar einen neuen Agentenstart am selben 15.12. wie Nvidia. Daher keine hohe Gewissheit. Nvidia liegt vorn wegen Kombination aus frischem Nemotron-Start, mehr als verdoppelten Gewinnen, besonders tiefer Korrektur und neuem zweistelligem Ausbruch. Das neue Kaufsignal vom 17.12. war beim Ersttipp 236/26 mit Stichtag 16.12. noch nicht vorhanden; historische Bewertungen nicht rückwirkend umschreiben.
+
+**Quellen und Beleggrenzen:**
+- Nvidia Agentenstart, 15.12.: https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/ ; unabhängiger Veröffentlichungskanal desselben Herausgebers: https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4
+- Nvidia Q3 FY27, 17.11.: https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx . Seit FY27 wird SBC nicht mehr aus Non-GAAP herausgerechnet; historische Vergleichsdaten im Release entsprechend angepasst.
+- AMD Q3, 03.11.: https://ir.amd.com/news-events/press-releases/detail/1303/amd-reports-third-quarter-2026-financial-results
+- Palantir Q3 Originalpräsentation: https://investors.palantir.com/files/Palantir%20-%20Q3%202026%20Business%20Update.pdf ; Agenten-Release-Notes (datierter Indexauszug; Vollabruf ohne Inhalt): https://www.palantir.com/docs/foundry/announcements/release-notes?filters=aip
+- Salesforce Q3 FY27, 02.12.: https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm
+- ServiceNow Q3, 28.10.: https://investor.servicenow.com/news/news-details/2026/ServiceNow-Reports-Third-Quarter-2026-Financial-Results/default.aspx
+- Alphabet Q3 offizielles Transkript, 28.10.: https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx
+- SAP Q3, 21.10.: https://news.sap.com/2026/10/sap-announces-q3-2026-results/
+- Historische Tagesreihen, ausschließlich bis 17.12.: https://stockanalysis.com/stocks/nvda/history/ ; https://stockanalysis.com/stocks/amd/history/ ; https://stockanalysis.com/stocks/pltr/history/ ; https://stockanalysis.com/stocks/crm/history/ ; https://stockanalysis.com/stocks/now/history/
+- Reuters vom 17.12., alternative Erklärung des Nvidia-Kurssprungs (Suchindexauszug, Direktabruf fehlgeschlagen): https://www.reuters.com/world/china/nvidia-shares-jump-as-lutnick-defends-china-chip-controls-2026-12-17/
+
+**Offen:** Originalreport, unabhängiger Veröffentlichungsbeleg, Aktienauflösung, Original-WKN und sämtliche originalen Handelsmarken. +2.537 % liefert keine Call-WKN. Keine Call-Empfehlung, keine bestätigte Ausführung und kein Trefferzählpunkt.
+
+
 ## Originalcall-Sammlung – 42 Ausgaben aus dem ZIP vom 11.11.2026
 
 Das Archiv enthält 43 PDFs. Die zweite Datei zu 74/25 ist bytegleich und zählt einmal. Die Tabellen beziehen sich auf den historischen Stand der jeweiligen Ausgabe.
